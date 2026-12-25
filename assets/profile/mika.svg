@@ -6,7 +6,7 @@
   .divider { stroke: #838691; stroke-opacity: .24 }
   @media (prefers-color-scheme: dark) {
     text { fill: #c2c5d0 }
-    .title { fill: #f5f5f7 }
+    .title { fill: #ffffff }
     .accent { fill: #ff4761 }
   }
 </style>
@@ -18,7 +18,7 @@
  <path d="M13 7h30a8 8 0 0 1 8 8v19a8 8 0 0 1-8 8H29L15 51v-9h-2a8 8 0 0 1-8-8V15a8 8 0 0 1 8-8Z" fill="url(#glass)"/>
  <path d="M14 23v4m7-10v15m7-19v23m7-17v11m7-8v5" stroke="#ffb3ad" stroke-width="2.8"/>
 </g>
-<text class="accent" x="86" y="39" font-size="20" letter-spacing="-.45">Tsundere AI Girlfriend</text>
+<text class="title" x="86" y="39" font-size="20" letter-spacing="-.45">Tsundere AI Girlfriend</text>
 <text x="86" y="63" font-size="15.5">Voice chat with Mika · Python</text>
 <path transform="translate(356 29)" class="accent" d="M0 2V.2h11v11H9.2V3.3L.4 12l-1.3-1.3L7.9 2Z"/>
 <path class="divider" d="M16 90.5h352"/>
