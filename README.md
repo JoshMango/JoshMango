@@ -1,4 +1,4 @@
-[![JoshMango — Joshua Mangubat · Android, web and Python](assets/orbit.svg)](https://joshmango-portfolio.vercel.app/)
+[![JoshMango — Joshua Mangubat · Android, web and Python](assets/profile/orbit.svg)](https://joshmango-portfolio.vercel.app/)
 
 <p align="center">
   <img src="assets/profile/hello.svg" width="450" alt="Hello World! I’m JoshMango 👋 I build web, Python, and Android apps around maps, business, and games."><br>
