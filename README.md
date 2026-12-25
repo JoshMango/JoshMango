@@ -2,7 +2,7 @@
 
 ## Hello World! I’m JoshMango 👋
 
-I’m a software developer who likes maps, games, and interfaces that move. I use Kotlin and Java for Android, TypeScript and PHP for the web, and Python when I want to try an idea on my desktop.
+I’m a software developer who likes websites, maps, games, and interfaces that style 😎. I am still eager to learn more and try out ideas further on!
 
 If you’re curious about the red cubes, **[fly through my portfolio](https://joshmango-portfolio.vercel.app/)**. Each one opens into a little solar system you can spin and explore. [See how I built it with Three.js →](https://github.com/JoshMango/MY-PORTFOLIO)
 
