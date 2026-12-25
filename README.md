@@ -1,6 +1,6 @@
 [![JoshMango — Joshua Mangubat · Android, web and Python](assets/orbit.svg)](https://joshmango-portfolio.vercel.app/)
 
-## Hey, I’m Josh 👋
+## Hello World! I’m JoshMango 👋
 
 I’m a software developer who likes maps, games, and interfaces that move. I use Kotlin and Java for Android, TypeScript and PHP for the web, and Python when I want to try an idea on my desktop.
 
