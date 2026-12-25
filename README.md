@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JoshMango/MyWay"><img src="assets/profile/myway.svg" width="386" alt="MyWay — Group trip planner · Kotlin"></a>
-  <a href="https://github.com/JoshMango/Passakay-restored-"><img src="assets/profile/passakay.svg" width="386" alt="Passakay — Campus shuttle tracker · Java"></a>
-  <a href="https://github.com/JoshMango/My-Genshin-Dashboard"><img src="assets/profile/dashboard.svg" width="386" alt="MyGenshinDashboard — Gear and team planner · Next.js"></a>
-  <a href="https://github.com/JoshMango/ReyKenTrade_Laravel"><img src="assets/profile/reyken.svg" width="386" alt="ReyKenTrade — Tire shop and order tracking · Laravel"></a>
-  <a href="https://github.com/JoshMango/Encryption_Py"><img src="assets/profile/encryption.svg" width="386" alt="Encryption_Py — Text encryption demo · Python"></a>
-  <a href="https://github.com/JoshMango/Tsundere-AI-Girlfriend"><img src="assets/profile/mika.svg" width="386" alt="Tsundere AI Girlfriend — Voice chat with Mika · Python"></a>
+  <a href="https://github.com/JoshMango/MyWay"><img src="assets/profile/projects/myway.svg" width="386" alt="MyWay — Group trip planner · Kotlin"></a>
+  <a href="https://github.com/JoshMango/Passakay-restored-"><img src="assets/profile/projects/passakay.svg" width="386" alt="Passakay — Campus shuttle tracker · Java"></a>
+  <a href="https://github.com/JoshMango/My-Genshin-Dashboard"><img src="assets/profile/projects/dashboard.svg" width="386" alt="MyGenshinDashboard — Gear and team planner · Next.js"></a>
+  <a href="https://github.com/JoshMango/ReyKenTrade_Laravel"><img src="assets/profile/projects/reyken.svg" width="386" alt="ReyKenTrade — Tire shop and order tracking · Laravel"></a>
+  <a href="https://github.com/JoshMango/Encryption_Py"><img src="assets/profile/projects/encryption.svg" width="386" alt="Encryption_Py — Text encryption demo · Python"></a>
+  <a href="https://github.com/JoshMango/Tsundere-AI-Girlfriend"><img src="assets/profile/projects/mika.svg" width="386" alt="Tsundere AI Girlfriend — Voice chat with Mika · Python"></a>
 </p>
 
 <p align="center">
