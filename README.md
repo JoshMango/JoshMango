@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="assets/profile/hello.svg" width="450" alt="Hello World! I’m JoshMango 👋 I build web, Python, and Android apps around maps, business, and games."><br>
-  <br><i align="center"> I am currently still learning how to code and develop </i><br>
+  <br><i align="center"> I am currently still learning how to code and develop </i><br><br><br>
   <a href="https://joshmango-portfolio.vercel.app/"><img src="assets/profile/portfolio.svg" alt="View portfolio" width="151"></a>
   <a href="https://github.com/JoshMango/MY-PORTFOLIO"><img src="assets/profile/code.svg" alt="Source code" width="140"></a>
 </p>
