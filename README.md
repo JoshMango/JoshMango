@@ -1,17 +1,25 @@
 [![JoshMango — Joshua Mangubat · Android, web and Python](assets/orbit.svg)](https://joshmango-portfolio.vercel.app/)
 
-## Hello World! I’m JoshMango <img src="assets/wavinghand.svg" width="32" alt="👋">
+<p align="center">
+  <img src="assets/profile/hello.svg" width="450" alt="Hello World! I’m JoshMango 👋 I build web and Android apps around maps and games."><br>
+  <a href="https://joshmango-portfolio.vercel.app/"><img src="assets/profile/portfolio.svg" alt="View portfolio" width="151"></a>
+  <a href="https://github.com/JoshMango/MY-PORTFOLIO"><img src="assets/profile/code.svg" alt="Source code" width="140"></a>
+</p>
 
-I’m a software developer who likes websites, maps, games, and interfaces that style 😎. I am still eager to learn more and try out ideas further on!
+<p align="center">
+  <img src="assets/profile/selected.svg" width="386" alt="Selected projects">
+</p>
 
-If you’re curious about the red cubes, **[fly through my portfolio](https://joshmango-portfolio.vercel.app/)**. Each one opens into a little solar system you can spin and explore. [See how I built it with Three.js →](https://github.com/JoshMango/MY-PORTFOLIO)
+<p align="center">
+  <a href="https://github.com/JoshMango/MyWay"><img src="assets/profile/myway.svg" width="386" alt="MyWay — Group trip planner · Kotlin"></a>
+  <a href="https://github.com/JoshMango/Passakay-restored-"><img src="assets/profile/passakay.svg" width="386" alt="Passakay — Campus shuttle tracker · Java"></a>
+  <a href="https://github.com/JoshMango/My-Genshin-Dashboard"><img src="assets/profile/dashboard.svg" width="386" alt="MyGenshinDashboard — Gear and team planner · Next.js"></a>
+  <a href="https://github.com/JoshMango/ReyKenTrade_Laravel"><img src="assets/profile/reyken.svg" width="386" alt="ReyKenTrade — Tire shop and order tracking · Laravel"></a>
+  <a href="https://github.com/JoshMango/Encryption_Py"><img src="assets/profile/encryption.svg" width="386" alt="Encryption_Py — Text encryption demo · Python"></a>
+  <a href="https://github.com/JoshMango/Tsundere-AI-Girlfriend"><img src="assets/profile/mika.svg" width="386" alt="Tsundere AI Girlfriend — Voice chat with Mika · Python"></a>
+</p>
 
-| Platform | Selected projects |
-| :---: | :--- |
-| <img src="assets/android.svg" width="80" alt=""><br>**Android** | **[MyWay](https://github.com/JoshMango/MyWay)** · Plan a group trip with shared places, live locations, and chat. Built with Kotlin, Jetpack Compose, and Firebase.<br><br>**[Passakay](https://github.com/JoshMango/Passakay-restored-)** · Students at the University of San Carlos can track shuttles while drivers scan boarding passes. Built with Java and ML Kit. |
-| <img src="assets/web.svg" width="80" alt=""><br>**Web** | **[MyGenshinDashboard](https://github.com/JoshMango/My-Genshin-Dashboard)** · Compare gear and simulate team rotations in a Next.js planner. [Try the dashboard ↗](https://mygenshindashboard.vercel.app/)<br><br>**[ReyKenTrade](https://github.com/JoshMango/ReyKenTrade_Laravel)** · A Laravel tire shop where buyers can track orders and sellers can manage the catalog. |
-| <img src="assets/python.svg" width="80" alt=""><br>**Python** | **[Encryption_Py](https://github.com/JoshMango/Encryption_Py)** · A Tkinter experiment that lets you encrypt a message and recover it with a password.<br><br>**[Tsundere AI Girlfriend](https://github.com/JoshMango/Tsundere-AI-Girlfriend)** · Chat with Mika, a desktop character who reads her Gemini replies aloud in a voice you choose. |
-
-### Say hello
-
-Tried a project or spotted something I could improve? Open an issue in [the project’s repository](https://github.com/JoshMango?tab=repositories). I’d love to hear what you tried and how it went.
+<p align="center">
+  <a href="https://mygenshindashboard.vercel.app/"><img src="assets/profile/demo.svg" alt="Genshin demo" width="154"></a>
+  <a href="https://github.com/JoshMango?tab=repositories"><img src="assets/profile/all.svg" alt="All repositories" width="162"></a>
+</p>
